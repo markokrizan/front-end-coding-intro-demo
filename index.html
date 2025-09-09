@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MealPlan Pro - Smart Weekly Meal Planning</title>
+    <link rel="stylesheet" href="styles/landing.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-brand">
+                <h1>🍽️ MealPlan Pro</h1>
+            </div>
+            <div class="nav-links">
+                <a href="#features">Features</a>
+                <a href="#how-it-works">How it Works</a>
+                <a href="meal-cards.html" class="btn-secondary">Try Now</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    Plan Your Perfect Week of 
+                    <span class="gradient-text">Healthy Meals</span>
+                </h1>
+                <p class="hero-description">
+                    Create balanced weekly meal plans with automatic macro tracking. 
+                    Drag, drop, and organize your meals across the week while keeping 
+                    track of your nutritional goals.
+                </p>
+                <div class="hero-buttons">
+                    <a href="meal-cards.html" class="btn-primary">
+                        Start Planning Now
+                        <span class="btn-arrow">→</span>
+                    </a>
+                    <button class="btn-demo" onclick="showDemo()">
+                        Watch Demo
+                        <span class="play-icon">▶</span>
+                    </button>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="meal-preview">
+                    <div class="meal-card-demo">
+                        <h3>🥗 Greek Salad</h3>
+                        <div class="macros-demo">
+                            <span>Protein: 12g</span>
+                            <span>Carbs: 8g</span>
+                            <span>Fat: 15g</span>
+                        </div>
+                    </div>
+                    <div class="meal-card-demo">
+                        <h3>🍗 Grilled Chicken</h3>
+                        <div class="macros-demo">
+                            <span>Protein: 35g</span>
+                            <span>Carbs: 2g</span>
+                            <span>Fat: 8g</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="features" class="features">
+            <div class="container">
+                <h2 class="section-title">Why Choose MealPlan Pro?</h2>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">🎯</div>
+                        <h3>Smart Macro Tracking</h3>
+                        <p>Automatically calculate daily macros as you add meals to your weekly plan</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🖱️</div>
+                        <h3>Drag & Drop Planning</h3>
+                        <p>Intuitive interface - simply drag meals to any day of the week</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">📊</div>
+                        <h3>Visual Progress</h3>
+                        <p>See your weekly nutrition goals at a glance with beautiful charts</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="how-it-works" class="how-it-works">
+            <div class="container">
+                <h2 class="section-title">How It Works</h2>
+                <div class="steps">
+                    <div class="step">
+                        <div class="step-number">1</div>
+                        <h3>Browse Meals</h3>
+                        <p>Choose from our curated collection of healthy meals with detailed macro information</p>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">2</div>
+                        <h3>Plan Your Week</h3>
+                        <p>Drag meals to specific days and watch your weekly nutrition plan come together</p>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">3</div>
+                        <h3>Track Progress</h3>
+                        <p>Monitor your daily and weekly macro goals with real-time calculations</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta">
+            <div class="container">
+                <div class="cta-content">
+                    <h2>Ready to Transform Your Meal Planning?</h2>
+                    <p>Join thousands of users who've simplified their weekly meal prep</p>
+                    <a href="meal-cards.html" class="btn-primary large">
+                        Get Started Free
+                        <span class="btn-arrow">→</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 MealPlan Pro. Built with ❤️ to demonstrate the power of web development.</p>
+        </div>
+    </footer>
+
+    <script src="scripts/landing.js"></script>
+</body>
+</html> 

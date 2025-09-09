@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meal Cards - MealPlan Pro</title>
+    <link rel="stylesheet" href="styles/meal-cards.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-brand">
+                <a href="index.html">🍽️ MealPlan Pro</a>
+            </div>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="meal-cards.html" class="active">Meal Cards</a>
+                <a href="meal-kanban.html" class="btn-secondary">View Planner</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main">
+        <div class="page-header">
+            <h1>Choose Your Meals</h1>
+            <p>Drag meals to add them to specific days, or click "Add to Day" to select a day</p>
+        </div>
+
+        <div class="filters">
+            <button class="filter-btn active" data-filter="all">All Meals</button>
+            <button class="filter-btn" data-filter="breakfast">🌅 Breakfast</button>
+            <button class="filter-btn" data-filter="lunch">🌞 Lunch</button>
+            <button class="filter-btn" data-filter="dinner">🌙 Dinner</button>
+            <button class="filter-btn" data-filter="snack">🍎 Snacks</button>
+        </div>
+
+        <div class="meal-grid" id="mealGrid">
+            <!-- Meals will be loaded here by JavaScript -->
+        </div>
+
+        <div class="quick-add-panel">
+            <h3>Quick Add to Day:</h3>
+            <div class="day-buttons">
+                <button class="day-btn" data-day="monday">Mon</button>
+                <button class="day-btn" data-day="tuesday">Tue</button>
+                <button class="day-btn" data-day="wednesday">Wed</button>
+                <button class="day-btn" data-day="thursday">Thu</button>
+                <button class="day-btn" data-day="friday">Fri</button>
+                <button class="day-btn" data-day="saturday">Sat</button>
+                <button class="day-btn" data-day="sunday">Sun</button>
+            </div>
+        </div>
+    </main>
+
+    <!-- Modal for meal details -->
+    <div id="mealModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div id="mealDetails">
+                <!-- Meal details will be loaded here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Day selection modal -->
+    <div id="dayModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h3>Add to which day?</h3>
+            <div class="day-selection">
+                <button class="day-select-btn" data-day="monday">Monday</button>
+                <button class="day-select-btn" data-day="tuesday">Tuesday</button>
+                <button class="day-select-btn" data-day="wednesday">Wednesday</button>
+                <button class="day-select-btn" data-day="thursday">Thursday</button>
+                <button class="day-select-btn" data-day="friday">Friday</button>
+                <button class="day-select-btn" data-day="saturday">Saturday</button>
+                <button class="day-select-btn" data-day="sunday">Sunday</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="scripts/meal-cards.js"></script>
+</body>
+</html> 

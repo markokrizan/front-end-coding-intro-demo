@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weekly Planner - MealPlan Pro</title>
+    <link rel="stylesheet" href="styles/meal-kanban.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-brand">
+                <a href="index.html">🍽️ MealPlan Pro</a>
+            </div>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="meal-cards.html">Meal Cards</a>
+                <a href="meal-kanban.html" class="active">Weekly Planner</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main">
+        <div class="page-header">
+            <h1>Your Weekly Meal Plan</h1>
+            <p>Drag meals between days to reorganize your week</p>
+            <div class="header-actions">
+                <button class="btn-secondary" onclick="clearWeek()">Clear Week</button>
+                <button class="btn-primary" onclick="exportPlan()">Export Plan</button>
+            </div>
+        </div>
+
+        <div class="week-overview">
+            <div class="week-stats">
+                <div class="stat-card">
+                    <h3>Total Meals</h3>
+                    <span id="totalMeals">0</span>
+                </div>
+                <div class="stat-card">
+                    <h3>Avg Daily Protein</h3>
+                    <span id="avgProtein">0g</span>
+                </div>
+                <div class="stat-card">
+                    <h3>Avg Daily Carbs</h3>
+                    <span id="avgCarbs">0g</span>
+                </div>
+                <div class="stat-card">
+                    <h3>Avg Daily Fat</h3>
+                    <span id="avgFat">0g</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="kanban-board">
+            <div class="day-column" data-day="monday">
+                <div class="day-header">
+                    <h2>Monday</h2>
+                    <div class="day-macros">
+                        <span class="macro protein">P: <span class="value">0</span>g</span>
+                        <span class="macro carbs">C: <span class="value">0</span>g</span>
+                        <span class="macro fat">F: <span class="value">0</span>g</span>
+                    </div>
+                </div>
+                <div class="meal-drop-zone" data-day="monday">
+                    <div class="empty-state">
+                        <p>Drop meals here or</p>
+                        <a href="meal-cards.html" class="add-meal-link">+ Add Meals</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="day-column" data-day="tuesday">
+                <div class="day-header">
+                    <h2>Tuesday</h2>
+                    <div class="day-macros">
+                        <span class="macro protein">P: <span class="value">0</span>g</span>
+                        <span class="macro carbs">C: <span class="value">0</span>g</span>
+                        <span class="macro fat">F: <span class="value">0</span>g</span>
+                    </div>
+                </div>
+                <div class="meal-drop-zone" data-day="tuesday">
+                    <div class="empty-state">
+                        <p>Drop meals here or</p>
+                        <a href="meal-cards.html" class="add-meal-link">+ Add Meals</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="day-column" data-day="wednesday">
+                <div class="day-header">
+                    <h2>Wednesday</h2>
+                    <div class="day-macros">
+                        <span class="macro protein">P: <span class="value">0</span>g</span>
+                        <span class="macro carbs">C: <span class="value">0</span>g</span>
+                        <span class="macro fat">F: <span class="value">0</span>g</span>
+                    </div>
+                </div>
+                <div class="meal-drop-zone" data-day="wednesday">
+                    <div class="empty-state">
+                        <p>Drop meals here or</p>
+                        <a href="meal-cards.html" class="add-meal-link">+ Add Meals</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="day-column" data-day="thursday">
+                <div class="day-header">
+                    <h2>Thursday</h2>
+                    <div class="day-macros">
+                        <span class="macro protein">P: <span class="value">0</span>g</span>
+                        <span class="macro carbs">C: <span class="value">0</span>g</span>
+                        <span class="macro fat">F: <span class="value">0</span>g</span>
+                    </div>
+                </div>
+                <div class="meal-drop-zone" data-day="thursday">
+                    <div class="empty-state">
+                        <p>Drop meals here or</p>
+                        <a href="meal-cards.html" class="add-meal-link">+ Add Meals</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="day-column" data-day="friday">
+                <div class="day-header">
+                    <h2>Friday</h2>
+                    <div class="day-macros">
+                        <span class="macro protein">P: <span class="value">0</span>g</span>
+                        <span class="macro carbs">C: <span class="value">0</span>g</span>
+                        <span class="macro fat">F: <span class="value">0</span>g</span>
+                    </div>
+                </div>
+                <div class="meal-drop-zone" data-day="friday">
+                    <div class="empty-state">
+                        <p>Drop meals here or</p>
+                        <a href="meal-cards.html" class="add-meal-link">+ Add Meals</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="day-column" data-day="saturday">
+                <div class="day-header">
+                    <h2>Saturday</h2>
+                    <div class="day-macros">
+                        <span class="macro protein">P: <span class="value">0</span>g</span>
+                        <span class="macro carbs">C: <span class="value">0</span>g</span>
+                        <span class="macro fat">F: <span class="value">0</span>g</span>
+                    </div>
+                </div>
+                <div class="meal-drop-zone" data-day="saturday">
+                    <div class="empty-state">
+                        <p>Drop meals here or</p>
+                        <a href="meal-cards.html" class="add-meal-link">+ Add Meals</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="day-column" data-day="sunday">
+                <div class="day-header">
+                    <h2>Sunday</h2>
+                    <div class="day-macros">
+                        <span class="macro protein">P: <span class="value">0</span>g</span>
+                        <span class="macro carbs">C: <span class="value">0</span>g</span>
+                        <span class="macro fat">F: <span class="value">0</span>g</span>
+                    </div>
+                </div>
+                <div class="meal-drop-zone" data-day="sunday">
+                    <div class="empty-state">
+                        <p>Drop meals here or</p>
+                        <a href="meal-cards.html" class="add-meal-link">+ Add Meals</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="scripts/meal-kanban.js"></script>
+</body>
+</html> 
